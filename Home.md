@@ -17,9 +17,14 @@ The `ConsoleDisplay` can be used as an **Interface**/**Parent**.
 You can choose the `Display` object to use as a *Param* in the Observer constructor.  
 
 [[Strategy](http://www.goprod.bouhours.net/?page=pattern&pat_id=21)]  
-The `NewsParser` inherits from the `HTMLParser` and defines what tag you want to parse and how.  
+The `NewsParser` inherits from the `HTMLParser` and defines **what tag you want to parse and how**.  
+You may want to change that if you parse article and not (link)indexes.    
 
 [[Observer](http://www.goprod.bouhours.net/?page=pattern&pat_id=16)]  
 The `Observer` Class aim to display *only relevant information*.  
 Just `register` what you're following, and then call the `notify` method.   
 
+[[Command](http://www.goprod.bouhours.net/?page=pattern&pat_id=6)]  
+The `NewsParser` and `Observer` classes use the **Command Pattern**.  
+This behaviour allows to delegate part of the *'Action'* to a Specialized Object.  
+In our case `Console Display` and `Engine` are responsible respectively for display and indexing.
