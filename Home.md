@@ -1,0 +1,24 @@
+# Intro
+The Wiki aims to give more information about specific behaviour and design pattern chosen.
+
+# UML Class Diagram
+
+# Behaviour
+The News Parser only works with "a" Tags, collecting href and link's text data.  
+----The href is reffered as **link** and data is parsed as **words**
+
+The Engine associate each word with the matching links,  
+and keep the count of apparitions of the word to compute trends.  
+
+# Design Pattern
+[Strategy]
+The `ConsoleDisplay` can be used as an **Interface**/**Parent**.  
+You can choose the `Display` object to use as a *Param* in the Observer constructor.  
+
+[Strategy]
+The `NewsParser` inherits from the `HTMLParser` and defines what tag you want to parse and how.  
+
+[Observer]
+The Observer Class aim to display only relevant information.  
+Just register what you're following, and then call the notify method.   
+
