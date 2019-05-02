@@ -2,6 +2,7 @@
 The Wiki aims to give more information about specific behaviour and design pattern chosen.
 
 # UML Class Diagram
+![UML Class Diagram](https://github.com/twpZero/pycrawl/raw/master/Pycrawl-ClassDiagram-draw.io.png)
 
 # Behaviour
 The `NewsParser` only works with **"a" Tags**, collecting *href* and link's *text data*.  
@@ -11,14 +12,14 @@ The `Engine` associate each **word** with the matching **links**,
 and keep the count of apparitions of the **word** to *compute trends*.  
 
 # Design Pattern
-[Strategy]
+[Strategy]  
 The `ConsoleDisplay` can be used as an **Interface**/**Parent**.  
 You can choose the `Display` object to use as a *Param* in the Observer constructor.  
 
-[Strategy]
+[Strategy]  
 The `NewsParser` inherits from the `HTMLParser` and defines what tag you want to parse and how.  
 
-[Observer]
+[Observer]  
 The `Observer` Class aim to display *only relevant information*.  
 Just `register` what you're following, and then call the `notify` method.   
 
