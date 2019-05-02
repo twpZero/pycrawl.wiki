@@ -12,14 +12,14 @@ The `Engine` associate each **word** with the matching **links**,
 and keep the count of apparitions of the **word** to *compute trends*.  
 
 # Design Pattern
-[Strategy]  
+[[Strategy](http://www.goprod.bouhours.net/?page=pattern&pat_id=21)]  
 The `ConsoleDisplay` can be used as an **Interface**/**Parent**.  
 You can choose the `Display` object to use as a *Param* in the Observer constructor.  
 
-[Strategy]  
+[[Strategy](http://www.goprod.bouhours.net/?page=pattern&pat_id=21)]  
 The `NewsParser` inherits from the `HTMLParser` and defines what tag you want to parse and how.  
 
-[Observer]  
+[[Observer](http://www.goprod.bouhours.net/?page=pattern&pat_id=16)]  
 The `Observer` Class aim to display *only relevant information*.  
 Just `register` what you're following, and then call the `notify` method.   
 
