@@ -1,5 +1,6 @@
 # Intro
-The Wiki aims to give more information about specific behaviour and design pattern chosen.
+The Wiki aims to give more information about specific behaviour and design pattern chosen.    
+You also can read the [FAQ](https://github.com/twpZero/pycrawl/wiki/FAQ).
 
 # UML Class Diagram
 ![UML Class Diagram](https://github.com/twpZero/pycrawl/raw/master/Pycrawl-ClassDiagram-draw.io.png)
